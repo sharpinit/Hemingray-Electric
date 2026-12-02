@@ -74,6 +74,8 @@ img {
     display: block;
     object-fit:cover;
 }
+/* <picture> only swaps sources; let its <img> size against the parent */
+picture { display: contents; }
 
 /* ============================================================
    LAYOUT
@@ -511,6 +513,7 @@ nav {
 .w-bg-3 { background: radial-gradient(ellipse at 30% 65%, rgba(243,116,33,0.22) 0%, var(--card) 75%); }
 .w-bg-4 { background: radial-gradient(ellipse at 70% 50%, rgba(163,124,83,0.38) 0%, var(--card) 75%); }
 .w-bg-5 { background: radial-gradient(ellipse at 50% 40%, rgba(97,188,182,0.28) 0%, var(--card) 75%); }
+.w-img-top { object-position: center 20%; }
 .w-info {
   position: absolute; inset: 0;
   background: linear-gradient(to top, rgba(15,14,15,0.88) 0%, transparent 52%);
