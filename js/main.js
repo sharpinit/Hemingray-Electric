@@ -12,13 +12,13 @@ function openDrawer() {
   if (firstLink) firstLink.focus();
 }
 
-function closeDrawer() {
+function closeDrawer(returnFocus = true) {
   drawer.classList.remove('open');
   drawer.setAttribute('aria-hidden', 'true');
   btn.setAttribute('aria-expanded', 'false');
   btn.setAttribute('aria-label', 'Open navigation menu');
   document.body.style.overflow = '';
-  btn.focus();
+  if (returnFocus) btn.focus();
 }
 
 if (btn && drawer) {
@@ -27,7 +27,8 @@ if (btn && drawer) {
   });
 
   drawer.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', closeDrawer);
+    /* Following a link: let the browser move focus to the target section */
+    link.addEventListener('click', () => closeDrawer(false));
   });
 
   document.addEventListener('keydown', e => {
