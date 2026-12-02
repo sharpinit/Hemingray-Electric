@@ -4,67 +4,118 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hemingray Electric | Twin Falls & Magic Valley Electrician</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<meta name="description" content="Licensed, insured electrician serving Twin Falls, Jerome & Gooding Counties. Honest work, fair pricing. Residential, commercial & emergency calls.">
+<meta name="description" content="Licensed, insured electrician serving Twin Falls, Magic Valley, Wood River Valley & Elmore County. Residential, commercial, EV chargers & 24/7 emergencies.">
+<link rel="canonical" href="https://hemingrayelectric.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:site_name" content="Hemingray Electric Company">
 <meta property="og:title" content="Hemingray Electric | Twin Falls & Magic Valley Electrician">
-<meta property="og:description" content="The electrician Magic Valley trusts. Residential, commercial, and emergency electrical services.">
+<meta property="og:description" content="Licensed electrician serving Magic Valley, Wood River Valley & Elmore County, Idaho. Residential, commercial, EV chargers, generators & 24/7 emergency calls.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hemingrayelectric.com/">
 <meta property="og:image" content="https://hemingrayelectric.com/img/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hemingray Electric Company logo: a utility pole with glass insulators and an orange lightning bolt">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hemingray Electric | Twin Falls & Magic Valley Electrician">
-<meta name="twitter:description" content="Licensed electrician serving Magic Valley. Residential, commercial, EV, generators, and emergency calls.">
+<meta name="twitter:description" content="Licensed electrician serving Magic Valley, Wood River Valley & Elmore County, Idaho. Residential, commercial, EV chargers, generators & 24/7 emergency calls.">
+<meta name="twitter:image" content="https://hemingrayelectric.com/img/og-image.png">
+<meta name="twitter:image:alt" content="Hemingray Electric Company logo: a utility pole with glass insulators and an orange lightning bolt">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Josefin+Sans:wght@600;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="canonical" href="https://hemingrayelectric.com/">
-<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "Electrician"],
-  "name": "Hemingray Electric Company",
-  "url": "https://hemingrayelectric.com/",
-  "telephone": "+12084205094",
-  "description": "Licensed electrician serving Magic Valley, Idaho. Residential, commercial, EV chargers, generators, and emergency calls.",
-  "image": "https://hemingrayelectric.com/img/og-image.png",
-  "logo": "https://hemingrayelectric.com/img/logo/hemingray-logo.svg",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Twin Falls",
-    "addressRegion": "ID",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 42.5558,
-    "longitude": -114.4701
-  },
-  "areaServed": ["Twin Falls County", "Jerome County", "Gooding County"],
-  "sameAs": [
-    "https://www.facebook.com/p/Hemingray-Electric-Company-LLC-61587938884205/"
-  ],
-  "priceRange": "$$",
-  "openingHours": "Mo-Su 00:00-23:59",
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Electrical Services",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential Electrical" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Electrical" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "EV Charger Installation" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Electrical Service" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Generator Installation" } }
-    ]
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://hemingrayelectric.com/#website",
+      "url": "https://hemingrayelectric.com/",
+      "name": "Hemingray Electric Company",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://hemingrayelectric.com/#business" }
+    },
+    {
+      "@type": "Electrician",
+      "@id": "https://hemingrayelectric.com/#business",
+      "name": "Hemingray Electric Company",
+      "legalName": "Hemingray Electric Company LLC",
+      "url": "https://hemingrayelectric.com/",
+      "telephone": "+1-208-420-5094",
+      "description": "Licensed, insured electrician serving Magic Valley, Wood River Valley and Elmore County, Idaho. Residential, commercial, EV chargers, generators and 24/7 emergency calls.",
+      "image": "https://hemingrayelectric.com/img/og-image.png",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://hemingrayelectric.com/img/logo/hemingray-electric-company-logo.png",
+        "width": 1200,
+        "height": 1200
+      },
+      "founder": { "@id": "https://hemingrayelectric.com/#owner" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Twin Falls",
+        "addressRegion": "ID",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        { "@type": "Place", "name": "Magic Valley, Idaho" },
+        { "@type": "Place", "name": "Wood River Valley, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Twin Falls County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Jerome County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Gooding County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Lincoln County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Minidoka County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Cassia County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Blaine County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Camas County, Idaho" },
+        { "@type": "AdministrativeArea", "name": "Elmore County, Idaho" }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "license",
+        "name": "Idaho electrical license #026095"
+      },
+      "sameAs": [
+        "https://www.facebook.com/p/Hemingray-Electric-Company-LLC-61587938884205/"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Electrical Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential New Construction", "description": "Full wiring from the ground up, coordinated with your builder and done to code." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential Remodels", "description": "Panels, rewires, lighting, and upgrades." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Projects", "description": "Dependable commercial installations, built to code and delivered on time." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "EV Charger Installation", "description": "Level 2 home and commercial chargers, sized right for your panel and your vehicle." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Electrical Calls", "description": "24/7 emergency electrical service." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Generator Installation and Service", "description": "Standby and portable generators: sized, installed, and serviced." } }
+        ]
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hemingrayelectric.com/#owner",
+      "name": "Zach Turnovec",
+      "jobTitle": "Owner",
+      "image": "https://hemingrayelectric.com/img/company/zach-head-shot.jpg",
+      "worksFor": { "@id": "https://hemingrayelectric.com/#business" }
+    }
+  ]
 }
 </script>
-<!-- NOTE: aggregateRating intentionally omitted until real Google reviews exist. When they do,
-     add it back here with the TRUE values, e.g.:
-     "aggregateRating": { "@type": "AggregateRating", "ratingValue": "X.X", "reviewCount": "N", "bestRating": "5" }
-     The numbers must match the live Google rating exactly, or Google can flag the markup. -->
 </head>
 <body>
 
@@ -198,7 +249,6 @@
   </section>
 
   <!-- SERVICES -->
-  <!-- Solar and Agricultural cards removed per owner. Remaining services renumbered 01–06. -->
   <section class="services" id="services" aria-labelledby="services-heading">
     <div class="wrap">
       <div class="eyebrow">What We Offer</div>
@@ -288,12 +338,6 @@
 
     </div>
   </section>
-
-  <!-- REVIEWS SECTION REMOVED: no Google review data yet.
-       Showing star ratings or testimonials with zero real reviews is an FTC issue and
-       invalid structured data. When real Google reviews exist, restore a #reviews section
-       here (heading was "What clients say"), add the "Reviews" nav links back, and re-add
-       aggregateRating in the JSON-LD with the TRUE rating and count. -->
 
   <!-- CONTACT -->
   <section class="contact" id="contact" aria-labelledby="contact-heading">
